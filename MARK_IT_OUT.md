@@ -123,7 +123,7 @@ Set these before the verdict is signed, whatever the type.
 
 ## 8. Project record
 
-Copy this form for each project.
+Copy this form for each project, or start from [templates/project-record.md](templates/project-record.md).
 
 | Field | Entry |
 | --- | --- |
